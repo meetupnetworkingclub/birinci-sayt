@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="az"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Birinci: məxfilik siyasəti və hesabın silinməsi</title>
+<meta name="description" content="Birinci tətbiqinin məxfilik siyasəti və hesabı silmək yolu">
+<link rel="icon" href="ikon.png">
+<style>
+@font-face{font-family:Inter;font-weight:400 800;font-display:swap;src:url(inter.woff2) format("woff2")}
+:root{--bg:#f4f2fa;--set:#fff;--ink:#1b1530;--soft:#5d5675;--vur:#5a1fd1;--xett:#e2dcf2;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#120e1f;--set:#1d1730;--ink:#f3f0fb;--soft:#b4abcc;--vur:#b79bff;--xett:#332a4d}}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.w{max-width:720px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(160deg,#6a30e6,#3a0fa0);color:#fff;padding:36px 0 40px}header .w{display:flex;gap:20px;align-items:center}header img{width:84px;height:84px;border-radius:20px;flex:none}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.02em}header p{color:#e9e0ff}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--xett)}nav a{display:inline-flex;align-items:center;min-height:48px;font-weight:600}
+a{color:var(--vur)}h2{font-size:26px;line-height:1.25;letter-spacing:-.015em;margin:40px 0 12px}h3{font-size:19px;margin:26px 0 6px}p+p{margin-top:12px}ul,ol{padding-left:22px}li{margin:7px 0}
+dl{background:var(--set);border-radius:18px;padding:6px 20px;margin:14px 0}dt{font-weight:700;padding-top:14px}dd{margin:2px 0 0;padding-bottom:14px;border-bottom:1px solid var(--xett)}dd:last-child{border:0}
+.q{background:var(--set);border-radius:18px;padding:20px;margin:16px 0}footer{color:var(--soft);font-size:15px;padding:36px 0 48px}
+</style></head>
+<body><header><div class="w"><img src="ikon.png" alt=""><div><h1>Birinci</h1><p>Məktəblərin bilik yarışı</p></div></div></header>
+<main class="w"><nav><a href="#mexfilik">Məxfilik siyasəti</a><a href="#silmek">Hesabı silmək</a><a href="#elaqe">Əlaqə</a></nav>
+
+<section id="mexfilik"><h2>Məxfilik siyasəti</h2>
+<p>Bu səhifə “Birinci” tətbiqinin hansı məlumatı aldığını, nə üçün işlətdiyini və necə sildiyini izah edir. Tətbiqin və məlumatın sahibi: MeetupDev. Tarix: 24 dekabr 2026.</p>
+<h3>Qısaca</h3><dl><dt>Nə yazılır</dt><dd>Ad və ya ləqəb, çəkilmiş obraz, məktəb və sinif. Oynadıqca cavablar, bal və nişanlar.</dd><dt>Nə istənmir</dt><dd>Soyad, doğum ili, telefon nömrəsi və şəkil. Ad əvəzinə ləqəb yazmaq olar.</dd><dt>Hamı görür</dt><dd>Ad, obraz, məktəb, bal və nişanlar.</dd><dt>Yalnız öz məktəbi görür</dt><dd>Sinif. Onu bu məktəbi seçib qoşulan şagirdlər görür. Başqa məktəbə və qeydiyyatsız baxana göstərilmir.</dd><dt>Başqa şagirdə göstərilmir</dt><dd>Cavablar və səhvlər.</dd><dt>Hesab silinəndə</dt><dd>Ad və obraz silinir, toplanan bal komandanın cəmində adsız qalır.</dd></dl>
+<h3>Hansı məlumat alınır</h3>
+<ul><li><b>Hesab:</b> yazdığın ad və ya ləqəb, seçdiyin obraz, məktəb və sinif, razılığın versiyası və tarixi.</li>
+<li><b>Oyun:</b> raundlar, cavablar, cavabın vaxtı, bal və nişanlar.</li>
+<li><b>Müraciət:</b> bizə yazdığın mətn.</li>
+<li><b>Texniki qeyd:</b> server hər sorğuda internet ünvanını (IP) və proqramın növünü görür. Bu, hücumdan qorunmaq və xətanı tapmaq üçündür.</li></ul>
+<p>Soyad, doğum ili, telefon nömrəsi, e-poçt, şəkil, telefonun yeri və kontaktlar istənmir. Tətbiqin yeganə icazəsi internetdir.</p>
+<h3>Nə üçün işlədilir</h3>
+<ul><li>raundu keçirmək, balı hesablamaq və reytinqi göstərmək üçün</li><li>zəif mövzularını sənə göstərmək üçün</li><li>ədalətsiz oyunu tapmaq və müraciətinə cavab vermək üçün</li></ul>
+<h3>Kimə verilir</h3>
+<p>Məlumat satılmır, reklam şirkətinə və sponsora verilmir. Tətbiqdə reklam və izləmə proqramı yoxdur. Baza və server Supabase (İrlandiya) xidmətində saxlanılır: o, məlumatı bizim adımızdan saxlayır və başqa məqsədlə işlətmir. Qanun tələb etsə, səlahiyyətli orqana verilə bilər.</p>
+<h3>Necə qorunur</h3>
+<ul><li>Telefonla server arasında əlaqə şifrələnir (HTTPS).</li><li>Bərpa kodunun özü yox, yalnız izi saxlanılır.</li><li>Hər sorğu yoxlanılır: telefon bazadan başqasının məlumatını oxuya bilmir, yalnız reytinqdə görünəni alır.</li><li>Başqa məktəbin şagirdinə sinfin göndərilmir.</li></ul>
+<h3>Nə qədər saxlanılır</h3>
+<p>Məlumat hesabın olduğu müddətdə saxlanılır. Hesab silinəndə nəyin getdiyi <a href="#silmek">aşağıda</a> yazılıb.</p>
+<h3>Uşaqlar və valideynlər</h3>
+<p>Tətbiq 8-11-ci sinif şagirdləri üçündür. Qoşulanda “16 yaşım tamam olub və ya valideynim icazə verir” sətri işarələnir. Valideyn uşağının məlumatını soruşa, düzəltdirə və ya sildirə bilər: <a href="#elaqe">bizə yazmaq</a> kifayətdir. Tətbiqdə çat, şəxsi mesaj və şəkil paylaşımı yoxdur.</p>
+<h3>Dəyişiklik</h3><p>Bu mətn dəyişəndə tarix də dəyişir. Kimin nəyi gördüyü dəyişsə, tətbiq bunu ayrıca bildirir.</p></section>
+
+<section id="silmek"><h2>Hesabı silmək</h2>
+<div class="q"><h3 style="margin-top:0">Tətbiqdə</h3><ol><li>“Birinci”ni aç, “Profil” bölməsinə keç.</li><li>Ən aşağıda “Hesabı sil” düyməsinə bas.</li><li>Təsdiqlə. Hesab dərhal silinir.</li></ol></div>
+<div class="q"><h3 style="margin-top:0">Tətbiq telefonda yoxdursa</h3><p><a href="mailto:ayxan22932@gmail.com?subject=Birinci%3A%20hesab%C4%B1n%20silinm%C9%99si">ayxan22932@gmail.com</a> ünvanına “Hesabımı silin” yaz və qeydiyyatda verilən bərpa kodunu əlavə et. Kod hesabın sənin olduğunu göstərir. Kod qalmayıbsa, reytinqdə görünən adını və məktəbini yaz, başqa yolla yoxlayaq. Xahişə 30 gün ərzində baxılır.</p></div>
+<h3>Nə silinir</h3><p>Ad və ya ləqəb, obraz, giriş məlumatı, bərpa kodu və müraciətlərin mətni.</p>
+<h3>Nə qalır</h3><p>Raundların nəticəsi, bal və nişan qeydi adsız qalır ki, məktəbin və sinfin cəmi pozulmasın. Razılığın tarixi də adsız qalır. Ad, obraz və giriş silindiyi üçün bu qeydlər heç kimin adına bağlı olmur və heç yerdə göstərilmir.</p></section>
+
+<section id="elaqe"><h2>Əlaqə</h2><p>MeetupDev<br><a href="mailto:ayxan22932@gmail.com">ayxan22932@gmail.com</a></p></section></main>
+<footer class="w">© 2026 MeetupDev</footer></body></html>
